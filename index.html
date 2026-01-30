@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharmesh Chauhan | 3D Resume</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      perspective: 1200px;
+    }
+
+    .resume {
+      width: 1100px;
+      max-width: 95%;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      overflow: hidden;
+      transform-style: preserve-3d;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .resume:hover {
+      transform: rotateY(-6deg) rotateX(4deg);
+    }
+
+    /* LEFT PANEL */
+    .left {
+      background: linear-gradient(180deg, #1c92d2, #f2fcfe);
+      color: #0f2027;
+      padding: 30px;
+    }
+
+    .profile {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: #0f2027;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      color: #fff;
+      margin: 0 auto 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .profile h1 {
+      font-size: 22px;
+      margin-bottom: 5px;
+    }
+
+    .profile p {
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section h2 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid rgba(0,0,0,0.2);
+      padding-bottom: 5px;
+    }
+
+    .section ul {
+      list-style: none;
+      font-size: 14px;
+    }
+
+    .section ul li {
+      margin-bottom: 8px;
+    }
+
+    /* RIGHT PANEL */
+    .right {
+      padding: 35px;
+      background: rgba(0,0,0,0.25);
+      backdrop-filter: blur(10px);
+    }
+
+    .right h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #7dd3fc;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      transform: translateZ(30px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 14px;
+      opacity: 0.85;
+      line-height: 1.5;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: linear-gradient(135deg, #38bdf8, #2563eb);
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 12px;
+      color: #7dd3fc;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      .resume {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume" id="resume">
+    <!-- LEFT -->
+    <div class="left">
+      <div class="profile">
+        <div class="avatar">DC</div>
+        <h1>Dharmesh Chauhan</h1>
+        <p>Frontend Developer</p>
+      </div>
+
+      <div class="section">
+        <h2>Contact</h2>
+        <ul>
+          <li>📍 Vadodara, India</li>
+          <li>📞 9510078439</li>
+          <li>✉️ dharmeshchauhand44@gmail.com</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Languages</h2>
+        <ul>
+          <li>English</li>
+          <li>Hindi</li>
+          <li>Gujarati</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Education</h2>
+        <ul>
+          <li><strong>BCA</strong> (2022 – 2025)<br/>ITM (SLS) Baroda University</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+      <div class="card">
+        <h2>Profile</h2>
+        <p>Frontend Developer with strong skills in HTML, CSS, JavaScript and experience with React & Angular. Passionate about building responsive, performance-focused, and visually engaging web interfaces.</p>
+      </div>
+
+      <div class="card">
+        <h2>Internship</h2>
+        <h3>Webmyne Systems Pvt. Ltd.</h3>
+        <p>Worked on frontend development using HTML, CSS, PHP, and MySQL. Built responsive interfaces and integrated frontend with backend systems.</p>
+      </div>
+
+      <div class="card">
+        <h2>Projects</h2>
+        <p><strong>Restaurant Management System</strong> – Menu, order tracking, and payment UI.</p>
+        <p><strong>Bus Ticket Reservation System</strong> – Dynamic seat selection, admin panel, and booking system.</p>
+        <p><strong>Adventure Packages Website</strong> – Interactive travel packages UI.</p>
+        <p><strong>E-Commerce Product Pages</strong> – Add to cart and dynamic product display.</p>
+      </div>
+
+      <div class="card">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">PHP</div>
+          <div class="skill">MySQL</div>
+          <div class="skill">GitHub</div>
+        </div>
+      </div>
+
+      <div class="card links">
+        <h2>Links</h2>
+        <a href="https://github.com/dharmeshchauhan09" target="_blank">GitHub</a>
+        <a href="https://restaurant-management-system-pi.vercel.app/" target="_blank">Restaurant App</a>
+        <a href="https://travel-website-6pcy.vercel.app/" target="_blank">Travel Website</a>
+        <a href="https://e-commerce-product-project-hnoc.vercel.app/" target="_blank">E-Commerce</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const resume = document.getElementById('resume');
+
+    document.addEventListener('mousemove', (e) => {
+      const x = (window.innerWidth / 2 - e.clientX) / 40;
+      const y = (window.innerHeight / 2 - e.clientY) / 40;
+      resume.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+    });
+
+    document.addEventListener('mouseleave', () => {
+      resume.style.transform = 'rotateY(0deg) rotateX(0deg)';
+    });
+  </script>
+
+</body>
+</html>
